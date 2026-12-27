@@ -1,12 +1,16 @@
 {
     "name": "discord-php/d.php",
-    "description": "DiscordPHP test bot",
+    "description": "DiscordPHP support, maintainer, and Message Studio bot",
     "type": "project",
     "require": {
-        "team-reflex/discord-php": "dev-master",
+        "php": "^8.1",
+        "ext-zlib": "*",
+        "team-reflex/discord-php": "^10.65",
         "vlucas/phpdotenv": "^5.2",
-        "davidcole1340/reactsh": "dev-master",
         "phpdocumentor/reflection": "^4.0"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5 || ^11.5 || ^12.0 || ^13.0"
     },
     "license": "AGPL-3.0-or-later",
     "authors": [
@@ -19,5 +23,14 @@
         "psr-4": {
             "DPHP\\": "src/"
         }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "DPHP\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit -c phpunit.xml.dist",
+        "commands:dump": "php bin/dump-commands.php"
     }
 }

@@ -2,8 +2,8 @@
 .env
 test.php
 .vscode
-composer.lock
 .php_cs.cache
+.phpunit.cache
 discord.log
 /.source-discordphp/
 /workers/docs-mcp/node_modules/
