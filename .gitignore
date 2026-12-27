@@ -2,6 +2,6 @@
 .env
 test.php
 .vscode
-composer.lock
 .php_cs.cache
+.phpunit.cache
 discord.log
